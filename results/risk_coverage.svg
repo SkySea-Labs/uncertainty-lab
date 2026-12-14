@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470">
+<rect width="760" height="470" fill="#fff"/>
+<g font-family="sans-serif" fill="#17243b">
+<text x="40" y="30" font-size="20" font-weight="bold">Confidence-based abstention under distribution shift</text>
+<text x="40" y="55" font-size="13">Binary synthetic data; means across seeds. Positive temperature scaling preserves the curve.</text>
+<line x1="80" y1="370.0" x2="700" y2="370.0" stroke="#e2e8f0"/>
+<text x="62" y="374.0" font-size="12" text-anchor="end">0.0</text>
+<line x1="80" y1="310.0" x2="700" y2="310.0" stroke="#e2e8f0"/>
+<text x="62" y="314.0" font-size="12" text-anchor="end">0.2</text>
+<line x1="80" y1="250.0" x2="700" y2="250.0" stroke="#e2e8f0"/>
+<text x="62" y="254.0" font-size="12" text-anchor="end">0.4</text>
+<line x1="80" y1="190.0" x2="700" y2="190.0" stroke="#e2e8f0"/>
+<text x="62" y="194.0" font-size="12" text-anchor="end">0.6</text>
+<line x1="80" y1="130.0" x2="700" y2="130.0" stroke="#e2e8f0"/>
+<text x="62" y="134.0" font-size="12" text-anchor="end">0.8</text>
+<line x1="80" y1="70.0" x2="700" y2="70.0" stroke="#e2e8f0"/>
+<text x="62" y="74.0" font-size="12" text-anchor="end">1.0</text>
+<text x="80" y="392" font-size="12" text-anchor="middle">0%</text>
+<text x="235.0" y="392" font-size="12" text-anchor="middle">25%</text>
+<text x="390.0" y="392" font-size="12" text-anchor="middle">50%</text>
+<text x="545.0" y="392" font-size="12" text-anchor="middle">75%</text>
+<text x="700" y="392" font-size="12" text-anchor="middle">100%</text>
+<line x1="80" y1="70" x2="80" y2="370" stroke="#17243b"/>
+<line x1="80" y1="370" x2="700" y2="370" stroke="#17243b"/>
+<text x="390" y="420" font-size="14" text-anchor="middle">Coverage: fraction of examples answered</text>
+<text x="20" y="245" font-size="14" transform="rotate(-90 20 245)">Risk: error rate among answered examples</text>
+<circle cx="142.00" cy="364.60" r="4" fill="#167d8d"/>
+<circle cx="235.00" cy="357.40" r="4" fill="#167d8d"/>
+<circle cx="390.00" cy="343.21" r="4" fill="#167d8d"/>
+<circle cx="545.00" cy="325.38" r="4" fill="#167d8d"/>
+<circle cx="700.00" cy="305.10" r="4" fill="#167d8d"/>
+<polyline points="142.00,364.60 235.00,357.40 390.00,343.21 545.00,325.38 700.00,305.10" fill="none" stroke="#167d8d" stroke-width="2.5"/>
+<text x="85" y="450" font-size="13" fill="#167d8d">In-distribution test</text>
+<circle cx="142.00" cy="303.85" r="4" fill="#b7472a"/>
+<circle cx="235.00" cy="288.16" r="4" fill="#b7472a"/>
+<circle cx="390.00" cy="273.19" r="4" fill="#b7472a"/>
+<circle cx="545.00" cy="262.64" r="4" fill="#b7472a"/>
+<circle cx="700.00" cy="253.84" r="4" fill="#b7472a"/>
+<polyline points="142.00,303.85 235.00,288.16 390.00,273.19 545.00,262.64 700.00,253.84" fill="none" stroke="#b7472a" stroke-width="2.5"/>
+<text x="355" y="450" font-size="13" fill="#b7472a">Shifted test</text>
+</g></svg>

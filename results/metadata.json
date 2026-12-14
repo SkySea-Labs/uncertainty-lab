@@ -1,0 +1,48 @@
+{
+  "calibration_examples_per_seed": 1000,
+  "ece": "10 equal-width top-label confidence bins on [0,1]; final bin includes 1",
+  "examples_per_test_split_per_seed": 4000,
+  "experiment": "synthetic-confidence-v1",
+  "fitted_temperatures": [
+    {
+      "seed": 11,
+      "temperature": 2.2579288096122627
+    },
+    {
+      "seed": 23,
+      "temperature": 2.732080513508791
+    },
+    {
+      "seed": 37,
+      "temperature": 2.732080513508791
+    },
+    {
+      "seed": 51,
+      "temperature": 2.6390158215457893
+    },
+    {
+      "seed": 71,
+      "temperature": 2.4199881784385853
+    }
+  ],
+  "overconfidence_logit_factor": 2.5,
+  "python": "3.12.16",
+  "reproduce": "python3 run_experiment.py --seeds 11 23 37 51 71 --calibration-size 1000 --test-size 4000",
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    71
+  ],
+  "source_sha256": {
+    "run_experiment.py": "3348755b97f3bdebeff58976ad04e5677df9a0c692afaccd0ec69abb5b2e6b10",
+    "src/uncertainty_lab/__init__.py": "b6fb1ade11c531894b1dae4cdb468090d5199549253190b0ca11620f84f4979c",
+    "src/uncertainty_lab/core.py": "83310b344a58f3e296901cbe9c4de0380a6363e9765fbaf5833a72579c1f4953"
+  },
+  "split_seed_derivation": "first 16 SHA256 bytes of uncertainty-lab:{seed}:{split}, big endian",
+  "synthetic_only": true,
+  "temperature_fit_data": "calibration only; no fitting on either test split",
+  "temperature_grid": "201 log-spaced values from 0.25 to 8, plus 1",
+  "uncertainty_summary": "sample standard deviation across independent seeds; not a confidence interval"
+}
